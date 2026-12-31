@@ -1,0 +1,430 @@
+{
+  "name": "ayaz",
+  "displayName": "Ayaz",
+  "description": "The Ayaz language: colours, mistakes while typing, F12, completion, and F5 plays it and draws it while it runs",
+  "version": "0.41.1",
+  "publisher": "alper-atay",
+  "license": "MIT",
+  "preview": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ayaz-lang/ayaz-lang-vscode"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "ayaz",
+        "aliases": [
+          "Ayaz"
+        ],
+        "extensions": [
+          ".ayaz"
+        ],
+        "configuration": "./language-configuration.json",
+        "icon": {
+          "light": "./icons/file-light.svg",
+          "dark": "./icons/file-dark.svg"
+        }
+      }
+    ],
+    "grammars": [
+      {
+        "language": "ayaz",
+        "scopeName": "source.ayaz",
+        "path": "./syntaxes/ayaz.tmLanguage.json"
+      }
+    ],
+    "configurationDefaults": {
+      "[ayaz]": {
+        "editor.tabSize": 3,
+        "editor.insertSpaces": true,
+        "editor.detectIndentation": false,
+        "editor.semanticHighlighting.enabled": true,
+        "editor.bracketPairColorization.enabled": false,
+        "editor.wordBasedSuggestions": "off",
+        "editor.guides.indentation": false,
+        "editor.unicodeHighlight.ambiguousCharacters": false,
+        "editor.unicodeHighlight.nonBasicASCII": false
+      },
+      "editor.tokenColorCustomizations": {
+        "textMateRules": [
+          {
+            "name": "Ayaz",
+            "scope": [
+              "storage.type.ayaz",
+              "storage.type.event.ayaz"
+            ],
+            "settings": {
+              "foreground": "#FF7B72"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": [
+              "constant.language.ayaz",
+              "keyword.operator.expression.ayaz"
+            ],
+            "settings": {
+              "foreground": "#569CD6"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": "constant.language.flawless.ayaz",
+            "settings": {
+              "foreground": "#3DDC84"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": "constant.language.flawed.ayaz",
+            "settings": {
+              "foreground": "#FFB52E"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": "constant.language.failed.ayaz",
+            "settings": {
+              "foreground": "#FF3B4E"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": "keyword.control.ayaz",
+            "settings": {
+              "foreground": "#D8A0DF"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": "entity.name.type.ayaz",
+            "settings": {
+              "foreground": "#4EC9B0"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": [
+              "entity.name.function.ayaz",
+              "entity.name.function.script.ayaz",
+              "support.function.ayaz"
+            ],
+            "settings": {
+              "foreground": "#DCDCAA"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": "entity.name.function.event.ayaz",
+            "settings": {
+              "foreground": "#FFE600"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": "variable.other.measure.ayaz",
+            "settings": {
+              "foreground": "#B8D7A3"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": "variable.parameter.ayaz",
+            "settings": {
+              "foreground": "#9CDCFE"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": [
+              "variable.other.ayaz",
+              "keyword.operator.ayaz"
+            ],
+            "settings": {
+              "foreground": "#DCDCDC"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": "string.quoted.double.ayaz",
+            "settings": {
+              "foreground": "#D69D85"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": [
+              "constant.numeric.ayaz",
+              "constant.numeric.unit.ayaz"
+            ],
+            "settings": {
+              "foreground": "#B5CEA8"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": "comment.line.number-sign.ayaz",
+            "settings": {
+              "foreground": "#57A64A"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": "variable.other.constant.ayaz",
+            "settings": {
+              "foreground": "#F2A7C3"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": "variable.other.inject.ayaz",
+            "settings": {
+              "foreground": "#9CDCFE"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": "entity.name.namespace.solution.ayaz",
+            "settings": {
+              "foreground": "#FFB000"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": "entity.name.namespace.module.ayaz",
+            "settings": {
+              "foreground": "#D08F1A"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": "entity.name.namespace.folder.ayaz",
+            "settings": {
+              "foreground": "#9A7434"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": "entity.name.type.trait.ayaz",
+            "settings": {
+              "foreground": "#22D3EE"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": "variable.other.thing.ayaz",
+            "settings": {
+              "foreground": "#FF8A3D"
+            }
+          },
+          {
+            "name": "Ayaz",
+            "scope": "support.type.ayaz",
+            "settings": {
+              "foreground": "#569CD6"
+            }
+          }
+        ]
+      },
+      "terminal.integrated.commandsToSkipShell": [
+        "ayaz.run"
+      ]
+    },
+    "commands": [
+      {
+        "command": "ayaz.run",
+        "title": "Run",
+        "category": "Ayaz",
+        "icon": "$(play)"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "ayaz.run",
+        "key": "f5",
+        "when": "(editorLangId == ayaz || resourceLangId == ayaz || activeWebviewPanelId == 'ayaz.drawing') && !inDebugMode"
+      }
+    ],
+    "menus": {
+      "editor/title/run": [
+        {
+          "command": "ayaz.run",
+          "when": "editorLangId == ayaz"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "ayaz.run",
+          "when": "editorLangId == ayaz || activeWebviewPanelId == 'ayaz.drawing'"
+        }
+      ]
+    },
+    "taskDefinitions": [
+      {
+        "type": "ayaz",
+        "required": [
+          "project"
+        ],
+        "properties": {
+          "project": {
+            "type": "string",
+            "description": "The folder that src lies in."
+          }
+        }
+      }
+    ],
+    "semanticTokenTypes": [
+      {
+        "id": "trait",
+        "superType": "interface",
+        "description": "What something can do"
+      },
+      {
+        "id": "thing",
+        "superType": "variable",
+        "description": "A thing that was written with def"
+      },
+      {
+        "id": "const",
+        "superType": "variable",
+        "description": "A value that stays"
+      },
+      {
+        "id": "measure",
+        "superType": "variable",
+        "description": "A calculation or a query"
+      },
+      {
+        "id": "script",
+        "superType": "function",
+        "description": "A script"
+      },
+      {
+        "id": "inject",
+        "superType": "variable",
+        "description": "The name of a script that was started"
+      },
+      {
+        "id": "field",
+        "superType": "parameter",
+        "description": "What a script takes or hands on"
+      },
+      {
+        "id": "subject",
+        "superType": "parameter",
+        "description": "The name behind select"
+      },
+      {
+        "id": "unit",
+        "superType": "keyword",
+        "description": "A unit of time"
+      },
+      {
+        "id": "builtin",
+        "superType": "function",
+        "description": "A function of the language"
+      },
+      {
+        "id": "basic",
+        "superType": "type",
+        "description": "A type that comes with the language"
+      }
+    ],
+    "semanticTokenScopes": [
+      {
+        "language": "ayaz",
+        "scopes": {
+          "trait": [
+            "entity.name.type.trait.ayaz"
+          ],
+          "thing": [
+            "variable.other.thing.ayaz"
+          ],
+          "const": [
+            "variable.other.constant.ayaz"
+          ],
+          "measure": [
+            "variable.other.measure.ayaz"
+          ],
+          "script": [
+            "entity.name.function.script.ayaz"
+          ],
+          "inject": [
+            "variable.other.inject.ayaz"
+          ],
+          "field": [
+            "variable.parameter.ayaz"
+          ],
+          "subject": [
+            "variable.parameter.ayaz"
+          ],
+          "unit": [
+            "constant.numeric.unit.ayaz"
+          ],
+          "builtin": [
+            "support.function.ayaz"
+          ],
+          "type": [
+            "entity.name.type.ayaz"
+          ],
+          "function": [
+            "entity.name.function.ayaz"
+          ],
+          "event": [
+            "entity.name.function.event.ayaz"
+          ],
+          "parameter": [
+            "variable.parameter.ayaz"
+          ],
+          "basic": [
+            "support.type.ayaz"
+          ]
+        }
+      }
+    ],
+    "configuration": {
+      "title": "Ayaz",
+      "properties": {
+        "ayaz.blocks.show": {
+          "type": "boolean",
+          "default": true,
+          "scope": "language-overridable",
+          "description": "Show every block with a line in the colour of its word, down to its 'end', and the block of the cursor with a light ground."
+        },
+        "ayaz.icon": {
+          "type": "string",
+          "default": "letter",
+          "enum": [
+            "letter",
+            "pamuk"
+          ],
+          "enumItemLabels": [
+            "The letter A",
+            "Pamuk, the little dog"
+          ],
+          "scope": "application",
+          "description": "The picture beside every .ayaz file. It is seen when VS Code is closed and opened again."
+        }
+      }
+    }
+  },
+  "main": "./out/extension.js",
+  "scripts": {
+    "bundle": "esbuild extension.js --bundle --platform=node --external:vscode --minify --loader:.svg=text --outfile=out/extension.js && esbuild view/view.jsx --bundle --jsx=automatic --minify --define:process.env.NODE_ENV=\\\"production\\\" --outfile=out/view.js"
+  },
+  "devDependencies": {
+    "@xyflow/react": "^13.1.0",
+    "esbuild": "^0.25.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vscode-languageclient": "^9.0.1"
+  },
+  "icon": "icons/ayaz.png"
+}

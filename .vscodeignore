@@ -1,0 +1,9 @@
+node_modules/**
+extension.js
+blocks.js
+icon.js
+package-lock.json
+*.vsix
+view/**
+.gitignore
+.gitattributes

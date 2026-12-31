@@ -1,0 +1,40 @@
+{
+  "comments": {
+    "lineComment": "#"
+  },
+  "brackets": [
+    [
+      "(",
+      ")"
+    ]
+  ],
+  "autoClosingPairs": [
+    {
+      "open": "(",
+      "close": ")"
+    },
+    {
+      "open": "\"",
+      "close": "\"",
+      "notIn": [
+        "string",
+        "comment"
+      ]
+    }
+  ],
+  "wordPattern": { "pattern": "[\\p{L}\\p{M}_]+", "flags": "u" },
+  "indentationRules": {
+    "increaseIndentPattern": "^\\s*(secret\\s+)?((script|type|trait|on)\\b.*|measure\\s+(many\\s+)?\\S+\\s+\\S+|intent|trigger|input|work|output|finally|ensure|else|repeat\\b.*|each\\b.*|(else\\s+)?if\\b.*\\bthen)\\s*(#.*)?$",
+    "decreaseIndentPattern": "^\\s*(end|else)\\b.*$"
+  },
+  "onEnterRules": [
+    {
+      "beforeText": "^\\s*#.*",
+      "afterText": "^\\s*\\S",
+      "action": {
+        "indent": "none",
+        "appendText": "# "
+      }
+    }
+  ]
+}

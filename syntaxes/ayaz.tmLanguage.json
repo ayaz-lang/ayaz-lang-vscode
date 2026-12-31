@@ -1,0 +1,267 @@
+{
+  "name": "Ayaz",
+  "scopeName": "source.ayaz",
+  "patterns": [
+    {
+      "name": "string.quoted.double.ayaz",
+      "begin": "\"",
+      "end": "\"(?!\")",
+      "patterns": [
+        {
+          "name": "constant.character.escape.ayaz",
+          "match": "\"\""
+        }
+      ]
+    },
+    {
+      "name": "comment.line.number-sign.ayaz",
+      "match": "#.*$"
+    },
+    {
+      "match": "^(package)\\s+(?:(@[\\p{Ll}\\p{Lo}\\p{Lm}\\p{M}]+(?:\\.[\\p{Ll}\\p{Lo}\\p{Lm}\\p{M}]+)*)(\\.)(?=@))?(@[\\p{Ll}\\p{Lo}\\p{Lm}\\p{M}]+)((?:\\.[\\p{Ll}\\p{Lo}\\p{Lm}\\p{M}]+)*)",
+      "captures": {
+        "1": {
+          "name": "keyword.control.ayaz"
+        },
+        "2": {
+          "name": "entity.name.namespace.solution.ayaz"
+        },
+        "4": {
+          "name": "entity.name.namespace.module.ayaz"
+        },
+        "5": {
+          "name": "entity.name.namespace.folder.ayaz"
+        }
+      }
+    },
+    {
+      "match": "^(use)\\s+(?:(@[\\p{Ll}\\p{Lo}\\p{Lm}\\p{M}]+(?:\\.[\\p{Ll}\\p{Lo}\\p{Lm}\\p{M}]+)*)(\\.)(?=@))?(@[\\p{Ll}\\p{Lo}\\p{Lm}\\p{M}]+)((?:\\.[\\p{Ll}\\p{Lo}\\p{Lm}\\p{M}]+)*)\\.(?:([\\p{Lu}\\p{Lo}][\\p{L}\\p{M}_]*)|([\\p{Ll}\\p{Lo}\\p{Lm}\\p{M}_]+))(?=\\s*(?:#.*)?$)",
+      "captures": {
+        "1": {
+          "name": "keyword.control.ayaz"
+        },
+        "2": {
+          "name": "entity.name.namespace.solution.ayaz"
+        },
+        "4": {
+          "name": "entity.name.namespace.module.ayaz"
+        },
+        "5": {
+          "name": "entity.name.namespace.folder.ayaz"
+        },
+        "6": {
+          "name": "entity.name.type.ayaz"
+        },
+        "7": {
+          "name": "variable.other.constant.ayaz"
+        }
+      }
+    },
+    {
+      "name": "storage.type.ayaz",
+      "match": "^secret(?= (?:type|trait|def|const|measure|script)\\b)"
+    },
+    {
+      "match": "(?:^|(?<=^secret ))(type)\\s+([\\p{L}\\p{M}_]+)(?:\\s+(extend)\\s+([\\p{L}\\p{M}_]+))?",
+      "captures": {
+        "1": {
+          "name": "storage.type.ayaz"
+        },
+        "2": {
+          "name": "entity.name.type.ayaz"
+        },
+        "3": {
+          "name": "storage.type.ayaz"
+        },
+        "4": {
+          "name": "entity.name.type.ayaz"
+        }
+      }
+    },
+    {
+      "match": "^\\s*(event)\\s+([\\p{Ll}\\p{Lo}\\p{Lm}\\p{M}_]+)(?=\\s*(?:when\\b.*|#.*)?$)",
+      "captures": {
+        "1": {
+          "name": "storage.type.event.ayaz"
+        },
+        "2": {
+          "name": "entity.name.function.event.ayaz"
+        }
+      }
+    },
+    {
+      "name": "storage.type.ayaz",
+      "match": "^\\s*end\\s+(type|trait|fun|script|measure)(?=\\s*(?:#.*)?$)"
+    },
+    {
+      "match": "(?:^\\s*|(?<=^secret ))(trait)\\s+([\\p{L}\\p{M}_]+)",
+      "captures": {
+        "1": {
+          "name": "storage.type.ayaz"
+        },
+        "2": {
+          "name": "entity.name.type.ayaz"
+        }
+      }
+    },
+    {
+      "match": "(?:^|(?<=^secret ))(def)\\s+([\\p{Lu}\\p{Lo}][\\p{L}\\p{M}_]*)\\s+([\\p{Ll}\\p{Lo}\\p{Lm}\\p{M}_]+)",
+      "captures": {
+        "1": {
+          "name": "storage.type.ayaz"
+        },
+        "2": {
+          "name": "entity.name.type.ayaz"
+        },
+        "3": {
+          "name": "variable.other.thing.ayaz"
+        }
+      }
+    },
+    {
+      "match": "(?:^|(?<=^secret ))(const)\\s+([\\p{Lu}\\p{Lo}][\\p{L}\\p{M}_]*)\\s+([\\p{Ll}\\p{Lo}\\p{Lm}\\p{M}_]+)",
+      "captures": {
+        "1": {
+          "name": "storage.type.ayaz"
+        },
+        "2": {
+          "name": "entity.name.type.ayaz"
+        },
+        "3": {
+          "name": "variable.other.constant.ayaz"
+        }
+      }
+    },
+    {
+      "begin": "^\\s*(fun)\\s+(?:(many)\\s+)?(?:([\\p{Lu}\\p{Lo}][\\p{L}\\p{M}_]*)\\s+)?([\\p{Ll}\\p{Lo}\\p{Lm}\\p{M}_]+)\\s*(\\()",
+      "beginCaptures": {
+        "1": {
+          "name": "storage.type.ayaz"
+        },
+        "2": {
+          "name": "storage.type.ayaz"
+        },
+        "3": {
+          "name": "entity.name.type.ayaz"
+        },
+        "4": {
+          "name": "entity.name.function.ayaz"
+        }
+      },
+      "end": "\\)|(?=#)|$",
+      "patterns": [
+        {
+          "match": "([\\p{Lu}\\p{Lo}][\\p{L}\\p{M}_]*)\\s+([\\p{Ll}\\p{Lo}\\p{Lm}\\p{M}_]+)",
+          "captures": {
+            "1": {
+              "name": "entity.name.type.ayaz"
+            },
+            "2": {
+              "name": "variable.parameter.ayaz"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "match": "(?:^|(?<=^secret ))(script)\\s+([\\p{L}\\p{M}_]+)",
+      "captures": {
+        "1": {
+          "name": "storage.type.ayaz"
+        },
+        "2": {
+          "name": "entity.name.function.script.ayaz"
+        }
+      }
+    },
+    {
+      "match": "(?:^|(?<=^secret ))(measure)\\s+(Number|Time|Bool)\\s+([\\p{L}\\p{M}_]+)",
+      "captures": {
+        "1": {
+          "name": "storage.type.ayaz"
+        },
+        "2": {
+          "name": "entity.name.type.ayaz"
+        },
+        "3": {
+          "name": "variable.other.measure.ayaz"
+        }
+      }
+    },
+    {
+      "match": "(?:^|(?<=^secret ))(measure)\\s+(many)\\s+([\\p{Lu}\\p{Lo}][\\p{L}\\p{M}_]*)\\s+([\\p{L}\\p{M}_]+)",
+      "captures": {
+        "1": {
+          "name": "storage.type.ayaz"
+        },
+        "2": {
+          "name": "storage.type.ayaz"
+        },
+        "3": {
+          "name": "entity.name.type.ayaz"
+        },
+        "4": {
+          "name": "variable.other.measure.ayaz"
+        }
+      }
+    },
+    {
+      "match": "([\\p{Ll}\\p{Lo}\\p{Lm}\\p{M}_]+)(\\.)([\\p{Ll}\\p{Lo}\\p{Lm}\\p{M}_]+)(?=\\s*\\()",
+      "captures": {
+        "1": {
+          "name": "variable.other.ayaz"
+        },
+        "3": {
+          "name": "entity.name.function.ayaz"
+        }
+      }
+    },
+    {
+      "match": "(-?\\b\\d+(?:\\.\\d+)?)(?:(\\.)(millisecond|second|minute|hour|day))?\\b",
+      "captures": {
+        "1": {
+          "name": "constant.numeric.ayaz"
+        },
+        "3": {
+          "name": "constant.numeric.unit.ayaz"
+        }
+      }
+    },
+    {
+      "name": "support.function.ayaz",
+      "match": "\\b(count|sum|min|max|mod|average|exist)(?=\\s*\\()"
+    },
+    {
+      "name": "constant.language.flawless.ayaz",
+      "match": "\\bflawless\\b"
+    },
+    {
+      "name": "constant.language.flawed.ayaz",
+      "match": "\\bflawed\\b"
+    },
+    {
+      "name": "constant.language.failed.ayaz",
+      "match": "\\bfailed\\b"
+    },
+    {
+      "name": "keyword.operator.expression.ayaz",
+      "match": "\\b(and|or|xor|not)\\b"
+    },
+    {
+      "name": "keyword.operator.ayaz",
+      "match": "<>|<=|>=|[=<>+*/-]"
+    },
+    {
+      "name": "keyword.control.ayaz",
+      "match": "\\b(intent|trigger|pass|limit|input|output|on|inject|task|work|do|finally|ensure|promise|wait|await|repeat|each|within|until|when|if|then|else|end|select|from|to|step|where|order|descend|distinct)\\b"
+    },
+    {
+      "name": "entity.name.type.ayaz",
+      "match": "\\b\\p{Lu}[\\p{L}\\p{M}]*\\b"
+    },
+    {
+      "name": "variable.other.ayaz",
+      "match": "\\b[\\p{Ll}\\p{Lo}\\p{Lm}\\p{M}_]+\\b"
+    }
+  ]
+}
