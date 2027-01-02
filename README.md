@@ -4,6 +4,8 @@
 
 > **Alpha**, as [the language itself](https://github.com/ayaz-lang/ayaz-script-language). Not for a real project yet.
 
+> **Never written a script before?** Begin with [Ayaz IDE](https://github.com/ayaz-lang/ayaz-ide), also an alpha: one file for Windows, and nothing to install. The same folder opens here later, and nothing in it has to change.
+
 ```
 code --install-extension ayaz-0.41.1.vsix
 ```
